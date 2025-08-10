@@ -1,0 +1,38 @@
+text,page,line_num
+Somalia Flood Exposure Methodology Note,1,0
+Analysis for 2024 HNRP,1,1
+This technical note summarises the methodology used to calculate the number of people,1,2
+potentially exposed to flooding in Somalia in the 2024 Somalia Humanitarian Needs and,1,3
+Response Plan (HNRP). The UN OCHA Centre for Humanitarian Data worked with awiderange,1,4
+of technical partners to develop a methodology that was then endorsed by the Somalia ICCG,1,5
+andHCT.,1,6
+Daily FloodScan (1998-2022) & WorldPop (2020 UN Adjusted) raster data wasanalysedtogain,1,7
+understanding of flood conditions across Somalia for both March-April-May (MAM) and,1,8
+October-November-December (OND) seasons. FloodScan daily flood fraction Standard Flood,1,9
+Exposure Depiction (SFED) was aggregated to yearly seasonal maximum fraction composites,1,10
+forboththeMAMandONDseasonsforallyearsofhistoricalFloodScandata(1998-2022).,1,11
+TheyearlyseasonalSFEDcompositeswerethenprocessed/reclassifiedintwodistinctways:,1,12
+1. Compositesreclassifiedtobinaryusinga20percentfloodfractionthreshold.,1,13
+2. Composites masked to just remove any flood fraction values < 0.05 percent and the,1,14
+floodfraction (0-100percent)retained.,1,15
+All composites in both sets of processed yearly-seasonal flood fraction rasters were then,1,16
+multiplied by the WorldPop (2020 UNAdjusted)populationestimaterastertocreatetwosetsof,1,17
+yearly seasonal flood exposure rasters. These were then aggregated at the second,1,18
+administrative level via zonal statistics (sum) to obtain the estimated population exposure per,1,19
+district for each season across all years for each set. These estimates were converted to the,1,20
+percent of population exposed by dividing the estimates by the total population per district,1,21
+(from World Pop raster). The percent exposure figure was then applied to the updated 2024,1,22
+"population data set (UN OCHA, UNFPA Methodology) to obtain updated population exposure",1,23
+estimates.Thesedatawerefurtheraggregatedtoadministrativelevel1.,1,24
+Ranges for exposure were estimated using percentiles for boththeMAMandONDseasonsper,1,25
+administrative level. As ECMWF seasonal forecast predicts an above average precipitation,1,26
+"season for MAM 2024, the range of populationexposed wasbasedonthe50th-95thpercentile",1,27
+"levels. Since there was no available data to inform predictions for OND 2024, the 25-75th",1,28
+percentile values were used to bound the range. The lower and upper limits of therangeswere,1,29
+Page1of2,1,30
+calculated at the administrative level using all of the historical yearly seasonal flood exposure,2,0
+estimates. The two sets of range estimates were combined conservatively by taking the,2,1
+maximumvalueforboththeupperandlowerboundsforeachseason.,2,2
+"Contact the OCHA Centre for Humanitarian Data via Leonardo Milano, Team Lead for Data",2,3
+Scienceatleonardo.milano@un.orgwithanyquestionsorfeedback.,2,4
+Page2of2,2,5
